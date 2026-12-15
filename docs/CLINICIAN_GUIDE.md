@@ -18,9 +18,10 @@ Go to **Settings → Voice**.
 - For a more natural voice on iPhone or iPad, open **iOS Settings → Accessibility → Spoken
   Content → Voices** and download an *Enhanced* or *Premium* voice. It then appears in the app's
   list.
-- **Personal Voice** (for people at risk of losing speech, such as ALS): record it in iOS
-  Settings → Accessibility → Personal Voice while speech is still clear, and allow apps to use
-  it. Banking a voice early is strongly recommended.
+- **Personal Voice** can be used with iOS features such as Live Speech and compatible native
+  apps. Voice Board's browser version cannot request access to or select Personal Voice; the
+  “Allow Apps to Request to Use” setting does not grant this website access. Personal Voice can
+  be used separately through iOS Live Speech.
 - Adjust speed, pitch and volume with − and +, then press **Test voice**.
 
 ## 3. Set up touch access (most important for motor impairment)

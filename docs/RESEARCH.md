@@ -189,12 +189,12 @@ Institute), a typeface designed to tell similar letters apart.
 | Double-tap zoom, rubber-band bounce, long-press callouts | `touch-action`, `overscroll-behavior: none`, `-webkit-touch-callout: none`. |
 | Notches and the home indicator | `viewport-fit=cover` with `env(safe-area-inset-*)` padding. |
 | iPhone landscape is only about 340 px tall | A side-rail layout gives the board the full height (tested at ≥ 44 px targets). |
-| Higher-quality voices | We prefer "Premium", "Enhanced" and "Neural" voices, hide novelty voices, and tell users how to download better voices and enable **Personal Voice**. |
+| Higher-quality voices | We prefer "Premium", "Enhanced" and "Neural" voices and hide novelty voices. Personal Voice requires a native iOS app to request authorization; this web app cannot request access. |
 
 We chose a **web app (PWA)** over native because it installs from Safari with no App Store, works
 offline, runs on iPad, iPhone, Android, Chromebook, Windows and Mac from one codebase, and is easy
-for clinicians to share. Native would add the ability to use Personal Voice without OS-level
-permission prompts, and better Switch Control integration. See the roadmap in the README.
+for clinicians to share. A native iOS wrapper could request Personal Voice authorization through
+AVFAudio and provide better Switch Control integration. See the roadmap in the README.
 
 ## 6. Personal language model ("learning")
 

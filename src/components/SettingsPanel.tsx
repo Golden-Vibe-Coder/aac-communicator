@@ -148,8 +148,9 @@ function SettingsContent() {
         </button>
         <p className="hint">
           No sound on iPhone or iPad? Check the silent switch and volume. For a more natural voice, download an “Enhanced” or “Premium”
-          voice in <strong>Settings → Accessibility → Spoken Content → Voices</strong>. If you banked your voice with Personal Voice, allow
-          apps to use it in <strong>Settings → Accessibility → Personal Voice</strong>.
+          voice in <strong>Settings → Accessibility → Spoken Content → Voices</strong>. Personal Voice isn’t supported by this browser
+          version: the iOS “Allow Apps to Request to Use” setting doesn’t let this website request access. You can use it separately with
+          iOS Live Speech.
         </p>
       </Section>
 

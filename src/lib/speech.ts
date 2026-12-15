@@ -1,7 +1,7 @@
 /**
- * Text-to-speech using the Web Speech API (speechSynthesis), which uses the voices built
- * into the operating system — on iPhone/iPad these include high-quality "Enhanced" and
- * "Premium" voices and the user's Personal Voice (if they allow it in iOS Settings).
+ * Text-to-speech using the browser's Web Speech API and voices it exposes. On iPhone/iPad
+ * these may include high-quality "Enhanced" and "Premium" voices. The web app can't request
+ * native iOS Personal Voice authorization.
  *
  * Platform quirks handled here (see docs/RESEARCH.md for sources):
  *  - iOS/Safari only speaks when `speak()` is called synchronously inside a user gesture.
