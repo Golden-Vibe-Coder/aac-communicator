@@ -1,0 +1,202 @@
+/*
+ * Design tokens.
+ * All text/background pairs meet WCAG AAA (7:1) for button labels in light, dark and
+ * high-contrast themes; UI boundaries meet 3:1 (WCAG 1.4.11). Verified by tests/e2e/a11y.spec.ts (axe).
+ */
+
+:root {
+  color-scheme: light;
+  --font: 'Atkinson Hyperlegible', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif;
+  --emoji: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+
+  --bg: #f4f1ec;
+  --surface: #fffdf9;
+  --surface-2: #ebe6de;
+  --text: #1c1a17;
+  --text-muted: #4f4a42;
+  --border: #8c8478; /* 3.3:1 on --bg: visible button edges */
+  --border-soft: #d9d2c6;
+  --accent: #3442c8; /* white text: 8.4:1 */
+  --accent-text: #ffffff;
+  --accent-soft: #e3e6fb;
+  --danger: #b42318;
+  --focus: #1b3fd6;
+  --focus-inner: #ffffff;
+  --shadow: 0 1px 0 rgb(0 0 0 / 0.05), 0 1px 3px rgb(40 30 10 / 0.12);
+  --shadow-pressed: inset 0 2px 4px rgb(0 0 0 / 0.12);
+  --chip-bg: #ffffff;
+
+  /* Modified Fitzgerald Key: tint (button fill) + stripe (accent edge). */
+  --wc-pronoun: #fff1b0;
+  --wc-pronoun-s: #b38f00;
+  --wc-verb: #d4f2cc;
+  --wc-verb-s: #2b8a3e;
+  --wc-noun: #ffdfc0;
+  --wc-noun-s: #d9480f;
+  --wc-adjective: #d3e4ff;
+  --wc-adjective-s: #1971c2;
+  --wc-adverb: #eadccd;
+  --wc-adverb-s: #8b5a2b;
+  --wc-preposition: #ffd8e8;
+  --wc-preposition-s: #c2255c;
+  --wc-social: #ffd8e8;
+  --wc-social-s: #c2255c;
+  --wc-question: #e5dbff;
+  --wc-question-s: #6741d9;
+  --wc-negation: #ffd4d4;
+  --wc-negation-s: #c92a2a;
+  --wc-conjunction: #ffffff;
+  --wc-conjunction-s: #868e96;
+  --wc-determiner: #e6e8ea;
+  --wc-determiner-s: #6c757d;
+
+  --radius: 14px;
+  --radius-sm: 10px;
+  --gap: 6px;
+  --text-scale: 1;
+  --hold-ms: 400ms;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+}
+
+@media (min-width: 700px) {
+  :root {
+    --gap: 8px;
+    --radius: 16px;
+  }
+}
+
+/* ---------- Dark ---------- */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #121316;
+  --surface: #1e2026;
+  --surface-2: #2a2d35;
+  --text: #f3f1ed;
+  --text-muted: #c4c0b8;
+  --border: #7a7f8c;
+  --border-soft: #353944;
+  --accent: #8f9bff; /* dark text on accent */
+  --accent-text: #0d1033;
+  --accent-soft: #272c52;
+  --danger: #ff8a80;
+  --focus: #9fb4ff;
+  --focus-inner: #000000;
+  --shadow: 0 1px 0 rgb(0 0 0 / 0.4);
+  --shadow-pressed: inset 0 2px 4px rgb(0 0 0 / 0.5);
+  --chip-bg: #2a2d35;
+
+  --wc-pronoun: #3b3410;
+  --wc-pronoun-s: #f2c94c;
+  --wc-verb: #183621;
+  --wc-verb-s: #69db7c;
+  --wc-noun: #40250f;
+  --wc-noun-s: #ff922b;
+  --wc-adjective: #142c4a;
+  --wc-adjective-s: #74c0fc;
+  --wc-adverb: #33261a;
+  --wc-adverb-s: #d0a374;
+  --wc-preposition: #3f1a2c;
+  --wc-preposition-s: #f783ac;
+  --wc-social: #3f1a2c;
+  --wc-social-s: #f783ac;
+  --wc-question: #2b2050;
+  --wc-question-s: #b197fc;
+  --wc-negation: #451c1c;
+  --wc-negation-s: #ff8787;
+  --wc-conjunction: #23262d;
+  --wc-conjunction-s: #adb5bd;
+  --wc-determiner: #2b2e35;
+  --wc-determiner-s: #adb5bd;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme='system'] {
+    color-scheme: dark;
+    --bg: #121316;
+    --surface: #1e2026;
+    --surface-2: #2a2d35;
+    --text: #f3f1ed;
+    --text-muted: #c4c0b8;
+    --border: #7a7f8c;
+    --border-soft: #353944;
+    --accent: #8f9bff;
+    --accent-text: #0d1033;
+    --accent-soft: #272c52;
+    --danger: #ff8a80;
+    --focus: #9fb4ff;
+    --focus-inner: #000000;
+    --shadow: 0 1px 0 rgb(0 0 0 / 0.4);
+    --shadow-pressed: inset 0 2px 4px rgb(0 0 0 / 0.5);
+    --chip-bg: #2a2d35;
+
+    --wc-pronoun: #3b3410;
+    --wc-pronoun-s: #f2c94c;
+    --wc-verb: #183621;
+    --wc-verb-s: #69db7c;
+    --wc-noun: #40250f;
+    --wc-noun-s: #ff922b;
+    --wc-adjective: #142c4a;
+    --wc-adjective-s: #74c0fc;
+    --wc-adverb: #33261a;
+    --wc-adverb-s: #d0a374;
+    --wc-preposition: #3f1a2c;
+    --wc-preposition-s: #f783ac;
+    --wc-social: #3f1a2c;
+    --wc-social-s: #f783ac;
+    --wc-question: #2b2050;
+    --wc-question-s: #b197fc;
+    --wc-negation: #451c1c;
+    --wc-negation-s: #ff8787;
+    --wc-conjunction: #23262d;
+    --wc-conjunction-s: #adb5bd;
+    --wc-determiner: #2b2e35;
+    --wc-determiner-s: #adb5bd;
+  }
+}
+
+/* ---------- High contrast (for low vision / cortical visual impairment) ---------- */
+:root[data-theme='contrast'] {
+  color-scheme: dark;
+  --bg: #000000;
+  --surface: #000000;
+  --surface-2: #1a1a1a;
+  --text: #ffffff;
+  --text-muted: #ffffff;
+  --border: #ffffff;
+  --border-soft: #ffffff;
+  --accent: #ffe600;
+  --accent-text: #000000;
+  --accent-soft: #333000;
+  --danger: #ff6b6b;
+  --focus: #00e5ff;
+  --focus-inner: #000000;
+  --shadow: none;
+  --shadow-pressed: none;
+  --chip-bg: #000000;
+
+  --wc-pronoun: #000;
+  --wc-pronoun-s: #ffe600;
+  --wc-verb: #000;
+  --wc-verb-s: #3dff6e;
+  --wc-noun: #000;
+  --wc-noun-s: #ff9f1a;
+  --wc-adjective: #000;
+  --wc-adjective-s: #4dc3ff;
+  --wc-adverb: #000;
+  --wc-adverb-s: #e0b080;
+  --wc-preposition: #000;
+  --wc-preposition-s: #ff7ac8;
+  --wc-social: #000;
+  --wc-social-s: #ff7ac8;
+  --wc-question: #000;
+  --wc-question-s: #c8a6ff;
+  --wc-negation: #000;
+  --wc-negation-s: #ff5c5c;
+  --wc-conjunction: #000;
+  --wc-conjunction-s: #ffffff;
+  --wc-determiner: #000;
+  --wc-determiner-s: #ffffff;
+}
