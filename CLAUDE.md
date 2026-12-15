@@ -23,6 +23,10 @@ In this cloud container Chromium is preinstalled; do **not** run `playwright ins
 4173 already has a `vite preview` running, Playwright reuses it, so rebuild (`npm run build`)
 first or you'll be testing stale files.
 
+## Change control
+Do not commit, push, merge into `main`, or deploy to production unless the user explicitly
+authorizes that action. A request to implement or validate a change is not permission to publish it.
+
 ## Non-negotiable invariants
 1. **Never move buttons based on usage.** Core and topic words have fixed cells for each grid
    size (`src/data/coreVocabulary.ts` `LAYOUT_SOURCE`). Learning may only change the

@@ -56,6 +56,9 @@ Add to Home Screen**.
 GitHub Pages is deployed from `dist/` by the workflow in `.github/workflows/deploy.yml` whenever
 `main` changes. Set the repository's Pages build source to **GitHub Actions**.
 
+Do not commit, push, merge into `main`, or deploy to production without the repository owner's
+explicit permission.
+
 ## Documentation
 | Doc | For |
 | --- | --- |
