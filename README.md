@@ -53,6 +53,9 @@ static host over **HTTPS**, such as GitHub Pages, Netlify, Cloudflare Pages or S
 required for the service worker and installation. Then open it in Safari and choose **Share →
 Add to Home Screen**.
 
+GitHub Pages is deployed from `dist/` by the workflow in `.github/workflows/deploy.yml` whenever
+`main` changes. Set the repository's Pages build source to **GitHub Actions**.
+
 ## Documentation
 | Doc | For |
 | --- | --- |
